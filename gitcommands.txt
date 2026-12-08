@@ -13,7 +13,9 @@
   git add .(all the files at once)
   // commit staged files
   git commit -m "your comments"
-  //
+  //see the difference in a git file(--- old snapshot +++ new changes)
+  git diff gitcommands.txt
+  //delete git repo
   rm -rf .git
   git branch
   git branch -M main
@@ -22,7 +24,7 @@
   //show the git history
   git log
   git log --oneline
-  //update local and remore repo and sync
+  //update local and remote repo and sync
   to delete file and update the remote repo follow below steps
   e.g
   git rm text.txt(local+git) 
