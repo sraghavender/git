@@ -4,6 +4,11 @@
   gh repo create myproject --public --push(existing git project)
   //clone remote repo  
   git clone git@github.com:sraghavender/JavaTutorial.git
+  
+  // "origin" is the name of your remote repository
+  //"master" is the name of the branch
+  //git remote add origin <REMOTE_URL>
+  git push -u origin master
   //initialize git locally
   git init
   // check the status of git
